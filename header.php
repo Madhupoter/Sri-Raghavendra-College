@@ -230,7 +230,7 @@
 
                     <!-- Google reCAPTCHA -->
                     <div class="mb-4">
-                        <div class="g-recaptcha" data-sitekey="6LfozzArAAAAAHg1RF0XJOXya3rZJZ3rf_LZnYJ6"></div>
+                        <div class="g-recaptcha" data-sitekey="AddYourOriginalKey"></div>
                     </div>
 
                     <div class="d-grid">
@@ -241,4 +241,5 @@
             </div>
         </div>
     </div>
+
 </div>
